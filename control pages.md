@@ -39,14 +39,14 @@ the default image that is displayed when no other image file matches the weather
 (and All Day) icon names use the following format:
 
 | | Weather Conditions Icons | |
-|---|---|---|
+|:---:|:---:|:---:|
 | ![](img/img_weather_plus_clear.png) | ![](img/img_weather_plus_cloudy.png) | ![](img/img_weather_plus_rain.png) |
 | weather+clear.png | weather+cloudy.png | weather+rain.png |
 		
 Nighttime icon names have the following format:
 		
 | | Nighttime Weather Conditions Icons | |
-|---|---|---|
+|:---:|:---:|:---:|
 | ![](img/img_weather_plus_nt_clear.png) | ![](img/img_weather_plus_nt_cloudy.png) | ![](img/img_weather_plus_nt_rain.png) |
 | weather+nt_clear.png | weather+nt_cloudy.png | weather+nt_rain.png
 		
@@ -56,7 +56,7 @@ used for current conditions and another for forecasts (you might want smaller fo
 example.)
 
 | | Weather Forecast Icons | |
-|---|---|---|
+|:---:|:---:|:---:|
 | ![](img/img_weatherForecast_plus_clear.png) | ![](img/img_weatherForecast_plus_cloudy.png) | ![](img/img_weatherForecast_plus_rain.png) |
 | forecast+clear.png | forecast+cloudy.png | forecast+chancestorms.png
 		
