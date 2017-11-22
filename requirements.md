@@ -3,7 +3,7 @@ installations, and should run "out of the box". I can't guarantee compatibility 
 versions of the resources listed below,
 
 | Resource | Version|
-|---|---|
+|:---:|---|
 | Indigo | the plugin requires Indigo 7.<br>It is not compatible with prior versions. |
 | Internet | the plugin requires Internet access.
 | Python | the plugin requires v2.7. |
