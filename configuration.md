@@ -66,7 +66,7 @@ logging messages:
   - **Informational Messages** - Useful information about plugin health.
   - **Warning Messages** - Typcially temporary conditions.
   - **Error Messages** - Conditions you might want to address.
-  - **Critical Messages** - errors that should probably be reported.
+  - **Critical Errors Only** - errors that should probably be reported.
 
 ***Note!*** Always use caution when posting debug output to a public place
 as user names, passwords, API keys and other sensitive 
