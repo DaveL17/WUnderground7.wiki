@@ -2,6 +2,7 @@ The Wunderground 7 Plugin supports the following triggers.
 
 ### Severe Weather Alerts
 ![Weather Location Offline](img/img_trigger_severe_weather_alert.png)
+
 You can create a trigger that will fire whenever a weather location reports at least one severe weather
 alert (if your weather location and source support severe weather alerts). Note that this trigger will 
 fire every time the conditions are met, so if you have weather stations updating every 5 minutes, the 
@@ -27,6 +28,7 @@ time (for example, 12 hours). Thanks to forum user Monstergerm for the great ide
 
 ### Weather Location Offline
 ![Weather Location Offline](img/img_trigger_weather_location_offline.png)
+
 Occasionally, a weather site will go offline or otherwise stop updating. You can use the Weather 
 Location Offline trigger to notify you of an offline condition or cause other things to happen within 
 Indigo. The plugin uses the custom state "currentObservationEpoch" to determine whether a site should 
