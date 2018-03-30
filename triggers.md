@@ -1,7 +1,8 @@
 The Wunderground 7 Plugin supports the following triggers.
 
 ### Severe Weather Alerts
-You can create a trigger that will fire whenever a weather location reports at least one severe weather 
+# ![Weather Location Offline](img/img_trigger_severe_weather_alert.png)
+You can create a trigger that will fire whenever a weather location reports at least one severe weather
 alert (if your weather location and source support severe weather alerts). Note that this trigger will 
 fire every time the conditions are met, so if you have weather stations updating every 5 minutes, the 
 trigger will fire every 5 minutes. There are ways to limit the number of times that the trigger will 
