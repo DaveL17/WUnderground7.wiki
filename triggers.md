@@ -25,7 +25,7 @@ remain disabled until you re-enable it, or have Indigo re-enable the trigger aft
 time (for example, 12 hours). Thanks to forum user Monstergerm for the great idea.
 
 ### Weather Location Offline
-# ![Weather Location Offline](img/img_weather_location_offline.png)
+# ![Weather Location Offline](img/img_trigger_weather_location_offline.png)
 Occasionally, a weather site will go offline or otherwise stop updating. You can use the Weather 
 Location Offline trigger to notify you of an offline condition or cause other things to happen within 
 Indigo. The plugin uses the custom state "currentObservationEpoch" to determine whether a site should 
