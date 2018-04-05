@@ -20,11 +20,14 @@ by text or email, turn off certain systems, or whatever. You could then create a
 sets the variable back to false if the alert status is also false. If you use this approach, you will 
 need a separate variable for each location trigger.
 
-Another option is to have Indigo fire the trigger and then disable the trigger automatically. As a part 
-of the trigger actions, select Sever Actions and then Enable/Disable actions. Select the trigger you 
-want to disable (in this example, the trigger itself) and then you can choose to have the trigger 
-remain disabled until you re-enable it, or have Indigo re-enable the trigger after a specified elapsed 
-time (for example, 12 hours). Thanks to forum user Monstergerm for the great idea.
+Thanks to forum user Monstergerm for a great idea: Another option is to have Indigo fire the trigger 
+and then disable the trigger automatically. As a part of the trigger actions, select Sever Actions and 
+then Enable/Disable actions. Select the trigger you want to disable (in this example, the trigger 
+itself) and then you can choose to have the trigger remain disabled until you re-enable it, or have 
+Indigo re-enable the trigger after a specified elapsed time (for example, 12 hours). Note that if you 
+choose to disable the trigger and the disable time is a factor of the plugin cycle time (i.e., 12 hours 
+and 15 minutes, respectively), then you may see a slight inconsistency on when the trigger is re-enabled. 
+This normal and if the settings conflict, the trigger will fire with the next plugin cycle.
 
 ### Weather Location Offline
 ![Weather Location Offline](img/img_trigger_weather_location_offline.png)
@@ -49,8 +52,12 @@ you want the trigger to take when a weather location goes offline. For example, 
 notification by text or email, turn off sprinkler systems, or whatever. If you use this approach, you 
 will need a separate variable for each location trigger.
 
-Another option is to have Indigo fire the trigger and then disable the trigger automatically. As a part 
-of the trigger actions, select Sever Actions and then Enable/Disable actions. Select the trigger you 
-want to disable (in this example, the trigger itself) and then you can choose to have the trigger 
-remain disabled until you re-enable it, or have Indigo re-enable the trigger after a specified elapsed 
-time (for example, 12 hours). Thanks to forum user Monstergerm for the great idea.
+Thanks to forum user Monstergerm for a great idea: Another option is to have Indigo fire the trigger 
+and then disable the trigger automatically. As a part of the trigger actions, select Sever Actions and 
+then Enable/Disable actions. Select the trigger you want to disable (in this example, the trigger 
+itself) and then you can choose to have the trigger remain disabled until you re-enable it, or have 
+Indigo re-enable the trigger after a specified elapsed time (for example, 12 hours). Note that if you 
+choose to disable the trigger and the disable time is a factor of the plugin cycle time (i.e., 12 hours 
+and 15 minutes, respectively), then you may see a slight inconsistency on when the trigger is re-enabled. 
+This normal and if the settings conflict, the trigger will fire with the next plugin cycle.
+
