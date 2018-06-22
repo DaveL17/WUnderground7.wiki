@@ -10,6 +10,7 @@
 [faqs](https://github.com/DaveL17/Wunderground7/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/Wunderground7/wiki/installation)  
 [menu items](https://github.com/DaveL17/Wunderground7/wiki/menu_items)  
+[privacy](https://github.com/DaveL17/Wunderground7/wiki/privacy)  
 [requirements](https://github.com/DaveL17/Wunderground7/wiki/requirements)  
 [scripting](https://github.com/DaveL17/Wunderground7/wiki/scripting)  
 [triggers](https://github.com/DaveL17/Wunderground7/wiki/triggers)  
