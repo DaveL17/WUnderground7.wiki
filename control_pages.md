@@ -57,7 +57,7 @@ example.)
 
 | | Weather Forecast Icons | |
 |:---:|:---:|:---:|
-| ![](img/img_weatherForecast_plus_clear.png) | ![](img/img_weatherForecast_plus_cloudy.png) | ![](img/img_weatherForecast_plus_rain.png) |
+| ![](img/img_weather_forecast_plus_clear.png) | ![](img/img_weather_forecast_plus_cloudy.png) | ![](img/img_weather_forecast_plus_rain.png) |
 | forecast+clear.png | forecast+cloudy.png | forecast+chancestorms.png
 		
 Images should be stored in the following directory (note that X represents the Indigo Version Number: 

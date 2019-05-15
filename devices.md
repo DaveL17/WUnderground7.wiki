@@ -12,7 +12,7 @@ custom-tailored configuration dialog to appear. The available options
 will vary based on the type of device selected. The following devices 
 are presently supported within the Wunderground 7 Plugin
 
-![Weather Device Configuration Dialog](img/img_weatherDeviceConfigDialog.png)
+![Weather Device Configuration Dialog](img/img_weather_device_config_dialog.png)
 
 - *WUnderground Weather*  
 The WUnderground Weather Device is probably the most common type of 

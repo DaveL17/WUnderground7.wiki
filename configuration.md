@@ -3,7 +3,7 @@ The settings are divided into six sections: Plugin Settings, Download Settings, 
 Settings, Alert Logging Settings, Update Notification Settings, and Debug Settings. Let’s look at 
 each of these in turn.
 
-![Plugin Configuration Dialog](img/img_pluginConfigDialog.png)
+![Plugin Configuration Dialog](img/img_plugin_config_dialog.png)
 
 - *Plugin Settings*  
 Wunderground 7 Plugin Settings control the main aspects of plugin functionality. There are only two 

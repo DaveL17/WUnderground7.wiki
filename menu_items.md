@@ -1,7 +1,7 @@
 In addition to the standard plugin menu items, the Wunderground 7 plugin 
 also provides:
 
-![Plugin Menu Items](img/img_pluginMenuItems.png)
+![Plugin Menu Items](img/img_plugin_menu_items.png)
 
 - *Enable/Disable All WU Devices*  
 Selecting either of these two menu items will turn communication on or off 
